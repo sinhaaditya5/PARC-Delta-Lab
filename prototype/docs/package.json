@@ -14,8 +14,8 @@
     "build": "node make_docx.js && node make_deck.js"
   },
   "dependencies": {
-    "docx": "^9.15.1",
+    "docx": "^9.16.2",
     "pptxgenjs": "^4.0.1",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   }
 }
